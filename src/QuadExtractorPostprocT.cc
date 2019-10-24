@@ -505,11 +505,11 @@ size_t QuadExtractorPostprocT<MeshT>::remove_isolated_vertices(std::vector<std::
                 std::cerr << "Face " << f_it->idx() << " with >= 10 vertices? That seems rather unlikely." << std::endl;
             }
 
-            if (innerCnt >= 10 && innerCnt <= 20) {
+            if (innerCnt >= 10) { // && innerCnt <= 20) {
                 std::cerr << "fv_it->idx(): " << fv_it->idx() << std::endl;
-            } else if (innerCnt > 20) {
+            }/* else if (innerCnt > 20) {
                 abort();
-            }
+            }*/
 #endif
         }
     }
